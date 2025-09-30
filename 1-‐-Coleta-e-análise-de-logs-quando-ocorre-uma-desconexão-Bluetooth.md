@@ -39,7 +39,8 @@ O trecho de código no sistema operacional Android responsável por logar essa i
 No caso da desconexão realizada pelo usuário, o logcat registrou o seguinte evento:
 
 ```Java
-09-29 11:51:45.415  2783  2963 I bt_shim_hci: packages/modules/Bluetooth/system/main/shim/hci_layer.cc:299 - operator(): ISO disconnection from GD, handle: 0x02, reason: 0x16
+
+09-29 11:51:45.415  2783  2963 I bt_shim_hci: packages/modules/Bluetooth/system/main/shim/hci_layer.cc:299 - operator(): ISO disconnection from GD, handle: 0x02, reason: 0x16      
 
 ```
 
@@ -54,7 +55,8 @@ Análise:
 Quando a conexão foi perdida devido ao afastamento dos dispositivos, o log apresentou uma _reason_ diferente:
 
 ```Java
-09-29 11:07:45.052  2783  2963 I bt_shim_hci: packages/modules/Bluetooth/system/main/shim/hci_layer.cc:299 - operator(): ISO disconnection from GD, handle: 0x03, reason: 0x08
+
+09-29 11:07:45.052  2783  2963 I bt_shim_hci: packages/modules/Bluetooth/system/main/shim/hci_layer.cc:299 - operator(): ISO disconnection from GD, handle: 0x03, reason: 0x08      
 
 ```
 
