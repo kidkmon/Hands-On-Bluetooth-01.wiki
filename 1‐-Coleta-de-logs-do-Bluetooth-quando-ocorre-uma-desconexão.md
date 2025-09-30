@@ -35,5 +35,5 @@ Os cenários foram propostos seguindo as seguintes abordagens:
 
 | Aluno(a) | Principais Contribuições |
 | :--- | :--- |
-| **[Matheus Fernandes]** | Pesquisa e coleta de logs |
 | **[Kid Mendes]** | Pesquisa e coleta de logs |
+| **[Matheus Fernandes]** | Pesquisa e coleta de logs |
