@@ -56,3 +56,9 @@ Os resultados obtidos foram os seguintes:
 ## Observações Importantes
 
 A detecção de dispositivos Bluetooth Classic (BR/EDR) pode ser menos consistente que a de dispositivos BLE, pois eles não anunciam sua presença de forma contínua. O comando btmgmt find pode precisar ser executado múltiplas vezes para obter uma leitura.
+
+
+## Alunos Responsáveis e Contribuições
+|Aluno |Principais Contribuições | 
+| -------- | -------- | 
+|Tarcísio Marinho |Pesquisa, teste inical e documentação  |  
