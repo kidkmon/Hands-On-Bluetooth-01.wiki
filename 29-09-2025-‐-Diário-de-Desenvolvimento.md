@@ -1,4 +1,4 @@
-## 29/09/2025 - Estudo, exploração e coleta de dados de cenários de testes específicos.
+## Estudo, exploração e coleta de dados de cenários de testes específicos.
 **Presentes:** Kid, Matheus A., Matheus O., Rivanildo, Tarcísio
 
 **Atividades:**
