@@ -1,5 +1,3 @@
-## B-Remeber Home
-
 ###  Objetivo Geral:
 Monitorar a conexão de dispositivos Bluetooth e notificar quando um dispositivo for esquecido;
 
