@@ -1,21 +1,14 @@
-## Estudo, exploração e coleta de dados de cenários de testes específicos.
+## Captura de RSSI de Dispositivos Bluetooth
 **Presentes:** Tarcísio
 
 **Atividades:**
-- Coletar logs do bluetooth quando ocorre uma desconexão;
-- Analisar logs do bluetooth quando ocorre uma desconexão;
-- Tentativa de build do LineageOS;
 
-**Problemas encontrados:**
-- Compilação do Lineage não finalizado na aula;
+O objetivo principal foi validar um método para capturar o RSSI de um dispositivo Bluetooth específico (um fone de ouvido) usando ferramentas de linha de comando no Linux, e verificar a correlação entre o valor do RSSI e a distância física entre o dispositivo e o receptor.
 
 **Evidências:**
 
-[Logs](https://github.com/kidkmon/Hands-On-Bluetooth-01/tree/main/logs)
-
-[Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/1-%E2%80%90-Coleta-e-an%C3%A1lise-de-logs-quando-ocorre-uma-desconex%C3%A3o-Bluetooth)
+[Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/2-%E2%80%90-Captura-de-RSSI-de-Dispositivos-Bluetooth)
 
 
 **Próximos passos:**
-- Tentativa de instalar LineageOS no moto G100;
-- Pesquisar sobre como coletar dados do RSSI relacionados ao Bluetooth
+- Tentativa de captura de dados do RSSI no Moto G100
