@@ -82,5 +82,5 @@ A linha de log encontrada no [_logcatDistance.txt_](https://github.com/kidkmon/H
 
 | Aluno(a) | Principais Contribuições |
 | :--- | :--- |
-| **[Kid Mendes]** | Pesquisa e coleta de logs |
+| **[Kid Mendes]** | Pesquisa, coleta de logs e documentação |
 | **[Matheus Fernandes]** | Pesquisa, coleta de logs e documentação |
