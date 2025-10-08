@@ -2,11 +2,12 @@
 **Presentes:** Kid, Matheus A., Matheus O., Rivanildo, Tarcísio
 
 **Atividades:**
-- Estudo de como alterar a UI de Settings na parte do Bluetooth;
-- Início da implementação para adicionar reason de desconexão no Bluetooth;
-- Capturar dados de RSSI Bluetooth no AOSP.
+* Coletar logs do bluetooth quando ocorre uma desconexão;
+* Analisar logs do bluetooth quando ocorre uma desconexão;
+* Tentativa de build do LineageOS;
 
 **Problemas encontrados:**
+* Compilação do Lineage não finalizado na aula;
 
 **Evidências:**
 
@@ -16,4 +17,5 @@
 
 
 **Próximos passos:**
-- 
+* Tentativa de instalar LineageOS no moto G100;
+* Pesquisar sobre como coletar dados do RSSI relacionados ao Bluetooth
