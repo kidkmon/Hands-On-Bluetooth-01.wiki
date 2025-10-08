@@ -9,6 +9,9 @@ Localizar onde ocorre a chamada do método de Disconnect de um dispositivo bluet
 
 Análise:
 
+<img width="841" height="209" alt="Screenshot_20251008_192721" src="https://github.com/user-attachments/assets/082cd520-274a-4230-9e2f-e1b9fd2b04bf" />
+
+
 
 ## **Alunos Responsáveis e Contribuições**
 
