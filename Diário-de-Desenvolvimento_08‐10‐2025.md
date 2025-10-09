@@ -17,6 +17,8 @@ Em um dos emuladores do Android o botão switch não foi renderizado na tela de 
 
 [Wiki]()
 
+[Screenshot da tela de Settings do Bluetooth com xml alterado](https://raw.githubusercontent.com/kidkmon/Hands-On-Bluetooth-01/refs/heads/main/wiki_imagens/5132018210126367558.jpg)
+
 
 **Próximos passos:**
 - Alterar o código xml da `Preference` do botão switch, para especificar qual layout deverá ser utilizado.
