@@ -96,13 +96,23 @@ Em um dos emuladores do Android o botão switch não foi renderizado na tela de 
 **Problemas encontrados:**
 - Build do Lineage não concluída durante o período do lab.
 
+- Ao executar o Logcat para verificar se a mudança de estado do botão switch estava sendo monitorada foi retornado a seguinte resposta: `10-10 19:23:53.820   850   850 W LeftBehindFeature: Não foi possível encontrar o SwitchPreference com a chave: key_left_behind_feature_enabled`
+
+Isso ocorreu porque o método `setupLeftBehindGlobalSwitch`, responsável por monitorar a mudança de estado, estava sendo chamado dentro do método `onAttach()`, que é executado assim que o fragmento se conecta a atividade, mas antes que a interface gráfica e as preferências do arquivo XML sejam de fato carregadas na memória, fazendo com que o método fosse procurar pelo switch antes que ele de fato existisse.
+
+A solução foi mover a chamada do método `setupLeftBehindGlobalSwitch` para o método `onCreate()`, fazendo com que ele seja executado depois que o arquivo `connected_devices.xml` fosse lido.
+
 
 **Evidências:**
 
 [Bluetooth Reason Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/3-%E2%80%90-Adicionar-reason-de-desconex%C3%A3o-no-BluetoothService)
+
+[Confirmação de que a classe Java está monitorando a mudança de estado do botão](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/main/wiki_imagens/WhatsApp%20Image%202025-10-10%20at%2019.44.34.jpeg)
 
 
 **Próximos passos:**
 - Terminar de buildar LineageOS.
 - Corrigir valores retornados do RSSI.
 - Testar implementação da reason de desconexão bluetooth.
+- Implementar a lógica para persistência das preferências do usuário.
+- Alterar o arquivo “connected_devices.xml” para incluir o botão switch que irá confirmar a rede Wi-Fi atual como segura.
