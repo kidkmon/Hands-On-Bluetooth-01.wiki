@@ -88,7 +88,7 @@ Em um dos emuladores do Android o botão switch não foi renderizado na tela de 
 **Presentes:** Kid, Matheus A., Matheus O., Rivanildo
 
 **Atividades:**
-- Adiciocionar método para reconhecer o status do botão switch de monitoramento da localiza
+- Adiciocionar método para reconhecer o status do botão switch de monitoramento.
 - Adicionar reason de desconexão de um dispositivo conectado.
 - Habilitar logs de RSSI relacionados ao Bluetooth, ajuste e tratamento de métodos para a chamada de logs.
 - Build LineageOS.
