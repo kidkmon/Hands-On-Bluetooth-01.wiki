@@ -80,24 +80,24 @@ No topo do arquivo, incluímos a definição de alarm_t e suas funções.
 Esta nova função é o coração do monitoramento. Ela pede o RSSI e se reagenda para a próxima execução.
 
 ```cpp
-// Intervalo de monitoramento em milissegundos (aqui, 5 segundos)
+// intervalo de monitoramento em milissegundos (aqui, 5 segundos)
 #define RSSI_POLL_INTERVAL_MS 5000
 
-// Esta é a função que o nosso timer vai chamar repetidamente
+// esta é a função que o nosso timer vai chamar repetidamente
 static void poll_rssi_cb(void* data) {
   tACL_CONN* p_acl = static_cast<tACL_CONN*>(data);
 
-  // Verificação de segurança: se a conexão não existe mais, pare.
+  // verificação de segurança: se a conexão não existe mais, pare.
   if (p_acl == nullptr || !p_acl->in_use) {
     LOG_INFO("SHAKKA_LOG: poll_rssi_cb - Conexão ACL não existe mais, parando o monitoramento.");
     return;
   }
 
-  // Usa o comando de envio direto para o hardware com o handle da conexão
+  // usa o comando de envio direto para o hardware com o handle da conexão
   LOG_INFO("SHAKKA_LOG: Monitorando RSSI para handle 0x%04x", p_acl->hci_handle);
   btsnd_hcic_read_rssi(p_acl->hci_handle);
 
-  // Reagenda o timer para a próxima execução, criando o loop
+  // reagenda o timer para a próxima execução, criando o loop
   alarm_set(p_acl->rssi_poll_timer, RSSI_POLL_INTERVAL_MS, poll_rssi_cb, p_acl);
 }
 ```
@@ -180,7 +180,7 @@ Ao encerrar a conexão:
 
 ## Conclusão
 
-Com estas modificações, o sistema operacional passa a monitorar ativamente a força do sinal de qualquer dispositivo conectado, fornecendo dados valiosos para depuração de conectividade que antes estavam inacessíveis nos logs padrão do sistema. O método garante que o monitoramento seja iniciado e interrompido de forma segura, acompanhando o ciclo de vida da conexão.
+Com estas modificações, o sistema operacional passa a monitorar ativamente a força do sinal de qualquer dispositivo conectado, fornecendo dados para depuração de conectividade que antes estavam inacessíveis nos logs padrão do sistema. Assim, facilitando a futura implementação da lógica para o esquecimento do dispositivo Bluetooth. O método garante que o monitoramento seja iniciado e interrompido de forma segura, acompanhando o ciclo de vida da conexão.
 
 ## Alunos Responsáveis e Contribuições
 |Aluno |Principais Contribuições | 
