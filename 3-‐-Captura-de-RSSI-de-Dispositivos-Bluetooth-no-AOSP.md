@@ -12,7 +12,7 @@ Por padrão, as compilações de produção do Android não registram o valor de
 
 Esta abordagem envolve a modificação direta do código-fonte da pilha Bluetooth do AOSP. 
 
-## Investigação Inicial: A Pista em `shim/acl.cc`
+## Investigação Inicial
 
 A primeira abordagem foi investigar o código-fonte em busca de funções que já existissem para lidar com a leitura de RSSI, mas que pudessem estar desativadas. Uma busca recursiva (`grep`) pelo termo "ReadRssi" revelou uma pista promissora no arquivo da camada de compatibilidade (shim) da pilha Bluetooth.
 
