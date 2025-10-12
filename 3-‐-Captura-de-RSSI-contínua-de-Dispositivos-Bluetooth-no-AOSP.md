@@ -1,4 +1,4 @@
-# 3 - Habilitando o Log Contínuo de RSSI no AOSP
+# Habilitando o Log Contínuo de RSSI no AOSP
 
 ## Objetivo Geral
 
