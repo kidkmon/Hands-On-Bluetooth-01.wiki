@@ -40,4 +40,4 @@ ERROR_DISCONNECT_REASON_TIMEOUT - código que será utilizado para localizar a r
 
 | Aluno(a) | Principais Contribuições |
 | :--- | :--- |
-| **[Kid Mendes]** | Pesquisa, implementação, testes e documentação |
+| **Kid Mendes** | Pesquisa, implementação, testes e documentação |
