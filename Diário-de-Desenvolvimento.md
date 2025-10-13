@@ -116,3 +116,26 @@ A solução foi mover a chamada do método `setupLeftBehindGlobalSwitch` para o 
 - Testar implementação da reason de desconexão bluetooth.
 - Implementar a lógica para persistência das preferências do usuário.
 - Alterar o arquivo “connected_devices.xml” para incluir o botão switch que irá confirmar a rede Wi-Fi atual como segura.
+
+***
+# 13/10/2025
+
+## Implementação BluetoothBroadcastApp, escrita da wiki de RSSI, UI
+**Presentes:** Kid, Rivanildo, Tarcísio
+
+**Atividades:**
+- Desenvolvimento de um app teste para registrar eventos relacionados à causa de desconexão por timeout de dispositivo conectado.
+- Escrita da wiki de RSSI, estudo e implementação da UI.
+
+**Problemas encontrados:**
+- Não foi possível testar o app no dia.
+
+**Evidências:**
+
+[Commit do BluetoothBroadcastTestApp](https://github.com/kidkmon/Hands-On-Bluetooth-01/commit/b4e6c3461bb7ae436031eb00763ee5a193ee420f)
+
+
+**Próximos passos:**
+- Instalar e validar funcionalidade do BluetoothBroadcastTestApp.
+- Implementar a lógica para persistência das preferências do usuário.
+- Alterar o arquivo “connected_devices.xml” para incluir o botão switch que irá confirmar a rede Wi-Fi atual como segura.
