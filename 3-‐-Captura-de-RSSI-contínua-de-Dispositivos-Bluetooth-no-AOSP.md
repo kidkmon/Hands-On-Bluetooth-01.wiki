@@ -177,6 +177,11 @@ Ao encerrar a conexão:
 
 <img width="958" height="66" alt="image" src="https://github.com/user-attachments/assets/7b3225a8-d49a-40c0-b436-8224c9374f65" />
 
+### Arquivos
+
+[dev/packages/modules/Bluetooth/system/main/shim/acl.cc](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/main/dev/packages/modules/Bluetooth/system/main/shim/acl.cc)
+[dev/packages/modules/Bluetooth/system/stack/acl/acl.cc](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/main/dev/packages/modules/Bluetooth/system/stack/acl/acl.cc)
+[dev/packages/modules/Bluetooth/system/stack/acl/acl.h](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/main/dev/packages/modules/Bluetooth/system/stack/acl/acl.h)
 
 ## Conclusão
 
