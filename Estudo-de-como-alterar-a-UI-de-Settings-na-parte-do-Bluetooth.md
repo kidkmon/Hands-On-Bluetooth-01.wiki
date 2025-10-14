@@ -11,7 +11,7 @@ Também foi identificado o arquivo BluetoothSwitchPreferenceController.java resp
 
 **Resultados**
 
-Com os arquivos encontrados, basta apenas editar os blocos que correspondem ao botao bluetooth. Os encontrados estao na camada de “System Apps”, mais especificamente dentro do app “Settings”.
+Com os arquivos encontrados, basta apenas editar os blocos que correspondem ao botao bluetooth. Os arquivos encontrados estao na camada de “System Apps”, mais especificamente dentro do app “Settings”.
 Os arquivos sao: 
 bluetooth_settings.xml
 <img width="736" height="33" alt="Screenshot_20251013_201039" src="https://github.com/user-attachments/assets/9230bf0d-ae6a-4f0a-97ba-f6365da130ed" />
