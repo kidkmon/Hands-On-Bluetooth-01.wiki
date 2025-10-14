@@ -13,8 +13,7 @@ O arquivo para tornar o botao funcional e bluetooth/BluetoothSwitchPreferenceCon
 
 Resultados
 
-Com os arquivos encontrados, basta apenas editar os blocos que correspondem ao botao bluetooth. 
-
+Com os arquivos encontrados, basta apenas editar os blocos que correspondem ao botao bluetooth. Os encontrados estao na camada de “System Apps”, mais especificamente dentro do app “Settings”.
 Os arquivos sao: 
 bluetooth_settings.xml
 <img width="733" height="27" alt="Screenshot_20251013_193826" src="https://github.com/user-attachments/assets/3d5fad3a-3162-4a90-8791-fb014c755b24" />
