@@ -5,7 +5,7 @@ O objetivo deste estudo é buscar como fazer alterações na interface de usuár
 Metodologia
 
 A pesquisa para descobrir como realizar as alteracoes na interface de usuário (UI) foi realizada através do ACS (Android Code Search) e sites de comunidades de desenvolvedores Android.
-Durante a pesquisa foi identificado o arquivo bluetooth_settings.xml responsável pelo botao Bluetooth
+Durante a pesquisa foi identificado o arquivo bluetooth_settings.xml responsável pela interface do botao Bluetooth
 
 Também foi identificado o arquivo BluetoothSwitchPreferenceController.java responsávél pela funcionalidade do botao liga/delisga do Bluetooth.
 O arquivo para tornar o botao funcional e bluetooth/BluetoothSwitchPreferenceController.java
