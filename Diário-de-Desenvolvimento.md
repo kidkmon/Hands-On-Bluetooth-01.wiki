@@ -139,3 +139,47 @@ A solução foi mover a chamada do método `setupLeftBehindGlobalSwitch` para o 
 - Instalar e validar funcionalidade do BluetoothBroadcastTestApp.
 - Implementar a lógica para persistência das preferências do usuário.
 - Alterar o arquivo “connected_devices.xml” para incluir o botão switch que irá confirmar a rede Wi-Fi atual como segura.
+
+***
+# 15/10/2025
+
+## Implementação do switch button de Wifi Zonas Seguras, escrita da wiki de UI, estudo de implementação de proximitymanager
+**Presentes:** Matheus A., Rivanildo, Tarcísio
+
+**Atividades:**
+- Implementação do switch button de Wifi Zonas Seguras;
+- Escrita da wiki de desenvolvimento da UI;
+- Estudo de implementação de proximitymanager.
+
+**Problemas encontrados:**
+- Não foi possível testar o app no dia.
+
+**Evidências:**
+
+[Switch Button Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/6-%E2%80%90-Implementar-Switch-Button-no-Settings-na-parte-do-Bluetooth)
+
+**Próximos passos:**
+- Instalar e validar funcionalidade do BluetoothBroadcastTestApp.
+- Implementar a lógica para persistência das preferências do usuário.
+
+***
+# 17/10/2025
+
+## Alteração do app, definição de atividades para o próximo ciclo
+**Presentes:** Kid, Matheus A., Matheus O., Rivanildo, Tarcísio
+
+**Atividades:**
+- Adição de novos logs para identificar qual intent está sendo criada quando ocorre uma desconexão;
+- Implementação dos switch buttons na UI do app;
+- Estudo de como capturar valores da intent de Bluetooth Disconnect.
+
+**Problemas encontrados:**
+- Terminar de buildar LineageOS no notebook DevTITANS.
+
+**Evidências:**
+
+[Commit de Logs](https://github.com/kidkmon/Hands-On-Bluetooth-01/commit/29dcbe23c0f431bb4e456e7c5cd7eb5e243cd010)
+
+**Próximos passos:**
+- Identificar a intent de desconexão e adaptar o método do BluetoothBroadcastTestApp.
+- Implementar a lógica para persistência das preferências do usuário.
