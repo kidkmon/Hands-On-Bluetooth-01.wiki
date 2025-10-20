@@ -15,6 +15,11 @@ Com os arquivos encontrados, basta apenas editar os blocos que correspondem ao b
 connected_devices.xml
 <img width="736" height="40" alt="Screenshot_20251017_182002" src="https://github.com/user-attachments/assets/6ed01dcf-7c25-4abf-b9fc-d1fbdf24dfab" />
 
+Trecho do código a ser adicionado na 
+
+<img width="736" height="129" alt="Screenshot_20251020_190539" src="https://github.com/user-attachments/assets/5b63d7b4-6f4a-4b16-b230-b3daab76b114" />
+
+
 
 BluetoothSwitchPreferenceController.java 
 
