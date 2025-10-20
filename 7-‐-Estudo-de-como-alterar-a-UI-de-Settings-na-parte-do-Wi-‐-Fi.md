@@ -24,6 +24,15 @@ Trecho do código a ser adicionado na tag PreferenceScreen, como mostra a figura
 
 Arquivo.java 
 
+Primeira tentativa de monitorar o botao wi-fi sem sucesso. So consegui monitorar a tela pra conectividade, e nao o botao 
+
+
+
+![WhatsApp Image 2025-10-17 at 20 32 00 (1)](https://github.com/user-attachments/assets/ca77e255-5e85-47b7-9d94-6a0212c290b7)
+
+
+
+
 colocar Screenshot do caminho
 
 Trecho do código a ser adicionado no Arquivo.java, como mostra a figura abaixo.
