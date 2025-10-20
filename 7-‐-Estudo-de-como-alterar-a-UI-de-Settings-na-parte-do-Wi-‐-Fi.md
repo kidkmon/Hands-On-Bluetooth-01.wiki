@@ -1,4 +1,4 @@
-# Objetivo Geral
+## Objetivo Geral
 
 O objetivo deste estudo é buscar como fazer alterações na interface de usuário (UI) da seção de Configurações de Wi-Fi no AOSP, visando a criacao de um novo botao que liga e desliga o Wi-Fi.
 
