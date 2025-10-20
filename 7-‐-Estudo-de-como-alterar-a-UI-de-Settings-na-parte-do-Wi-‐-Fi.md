@@ -2,13 +2,13 @@
 
 O objetivo deste estudo é buscar como fazer alterações na interface de usuário (UI) da seção de Configurações de Wi-Fi no AOSP, visando a criacao de um novo botao que liga e desliga o Wi-Fi.
 
-Metodologia
+## Metodologia
 
 A pesquisa para descobrir como realizar as alteracoes na interface de usuário (UI) foi realizada através do ACS (Android Code Search) e sites de comunidades de desenvolvedores Android. Durante a pesquisa foi identificado o arquivo connected_devices.xml responsável pela interface do botao Wi-Fi.
 
 Também foi identificado o Arquivo.java responsávél pela funcionalidade do botao liga/delisga do Wi-Fi.
 
-Resultados
+## Resultados
 
 Com os arquivos encontrados, basta apenas editar os blocos que correspondem ao botao Wi-Fi. Os arquivos encontrados estao na camada de “System Apps”, mais especificamente dentro do app “Settings”. Os arquivos sao: 
 
