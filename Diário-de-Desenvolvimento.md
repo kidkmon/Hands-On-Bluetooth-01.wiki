@@ -183,3 +183,23 @@ A solução foi mover a chamada do método `setupLeftBehindGlobalSwitch` para o 
 **Próximos passos:**
 - Identificar a intent de desconexão e adaptar o método do BluetoothBroadcastTestApp.
 - Implementar a lógica para persistência das preferências do usuário.
+
+***
+# 20/10/2025
+
+## Implementação da UI do app, tentativa de fix para reason do bluetooth
+**Presentes:** Kid, Matheus A., Matheus O., Rivanildo
+
+**Atividades:**
+- Implementação dos switch buttons na UI do app;
+- Análise do código e tentativas de fixes para reason do bluetooth na intent
+
+**Problemas encontrados:**
+- Não foi encontrado nenhum fix.
+
+**Evidências:**
+
+
+**Próximos passos:**
+- Implementar fix da reason do bluetooth na intent
+- Implementar a lógica para persistência das preferências do usuário.
