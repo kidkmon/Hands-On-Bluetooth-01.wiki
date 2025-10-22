@@ -203,3 +203,24 @@ A solução foi mover a chamada do método `setupLeftBehindGlobalSwitch` para o 
 **Próximos passos:**
 - Implementar fix da reason do bluetooth na intent
 - Implementar a lógica para persistência das preferências do usuário.
+
+***
+# 22/10/2025
+
+## Mudança de prioridades, novas soluções e implementação da UI do app
+**Presentes:** Kid, Matheus A., Matheus O., Rivanildo
+
+**Atividades:**
+- Despriorização da solução de mandar a reason para a camada de aplicação;
+- Priorização de mandar os sinais de RSSI para a camada de aplicação;
+- Implementação dos switch buttons na UI do app;
+
+**Problemas encontrados:**
+- Dificuldades e aprendizados de implementar uma JNI para a utilização do método que adquire os dados do RSSI.
+
+**Evidências:**
+
+
+**Próximos passos:**
+- Implementar JNI para a captura de sinais do RSSI.
+- Implementar a lógica para persistência das preferências do usuário.
