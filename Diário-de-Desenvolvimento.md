@@ -219,6 +219,7 @@ A solução foi mover a chamada do método `setupLeftBehindGlobalSwitch` para o 
 - Dificuldades e aprendizados de implementar uma JNI para a utilização do método que adquire os dados do RSSI.
 
 **Evidências:**
+
 [Commit](https://github.com/kidkmon/Hands-On-Bluetooth-01/commit/5a2a32a181cebcbffe3196d9ac964e545c9f80ee)
 
 **Próximos passos:**
