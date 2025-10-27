@@ -23,7 +23,7 @@ Esta solução utiliza a API BTM (`Bluetooth Manager`) para gerenciar o fluxo as
 
 ### 1. Estrutura de Dados da Conexão (Stack C++)
 
-* **Arquivo:** `packages/modules/Bluetooth/system/stack/acl/acl.h`
+* **Arquivo:** [`packages/modules/Bluetooth/system/stack/acl/acl.h`](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/1c2053cc30a60130a66c77e84c1a8cacee01852b/dev/packages/modules/Bluetooth/system/stack/acl/acl.h)
     * Adicionado `#include "stack/include/hci_error_code.h"` no topo para `HCI_RSSI_INVALID`.
     * Adicionados os campos `alarm_t* rssi_poll_timer;` e `int8_t last_known_rssi;` à `struct tACL_CONN`.
     * Adicionado o campo `tHCI_REASON last_disconnect_reason;` à `struct tACL_CONN`.
@@ -43,7 +43,7 @@ Esta solução utiliza a API BTM (`Bluetooth Manager`) para gerenciar o fluxo as
     };
     ```
 
-* **Arquivo:** `packages/modules/Bluetooth/system/stack/acl/acl.cc`
+* **Arquivo:** [`packages/modules/Bluetooth/system/stack/acl/acl.cc`](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/1c2053cc30a60130a66c77e84c1a8cacee01852b/dev/packages/modules/Bluetooth/system/stack/acl/acl.cc)
     * Modificada a **implementação** de `void tACL_CONN::Reset()` para inicializar os novos campos:
 
     ```c++
@@ -59,7 +59,7 @@ Esta solução utiliza a API BTM (`Bluetooth Manager`) para gerenciar o fluxo as
 
 ### 2. Lógica do Loop e Armazenamento (C++)
 
-* **Arquivo:** `packages/modules/Bluetooth/system/stack/acl/btm_acl.cc`
+* **Arquivo:** [`packages/modules/Bluetooth/system/stack/acl/btm_acl.cc`](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/1c2053cc30a60130a66c77e84c1a8cacee01852b/dev/packages/modules/Bluetooth/system/stack/acl/btm_acl.cc)
     * **Includes Adicionados:**
         ```c++
         #include "osi/include/alarm.h"
@@ -164,7 +164,7 @@ Esta solução utiliza a API BTM (`Bluetooth Manager`) para gerenciar o fluxo as
 
 ### 3. Ponte JNI para Leitura dos Valores (JNI C++)
 
-* **Arquivo:** `packages/modules/Bluetooth/android/app/jni/com_android_bluetooth_btservice_AdapterService.cpp`
+* **Arquivo:** [`packages/modules/Bluetooth/android/app/jni/com_android_bluetooth_btservice_AdapterService.cpp`](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/1c2053cc30a60130a66c77e84c1a8cacee01852b/dev/packages/modules/Bluetooth/android/app/jni/com_android_bluetooth_btservice_AdapterService.cpp)
     * **Includes Adicionados:**
         ```c++
         #include "stack/include/btm_api.h" // Para BTM_ReadRssi e tBTM_STATUS
@@ -243,7 +243,7 @@ Esta solução utiliza a API BTM (`Bluetooth Manager`) para gerenciar o fluxo as
 
 ### 4. Declarações Nativas (Java Framework)
 
-* **Arquivo:** `packages/modules/Bluetooth/android/app/src/com/android/bluetooth/btservice/AdapterNativeInterface.java`
+* **Arquivo:** [`packages/modules/Bluetooth/android/app/src/com/android/bluetooth/btservice/AdapterNativeInterface.java`](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/1c2053cc30a60130a66c77e84c1a8cacee01852b/dev/packages/modules/Bluetooth/android/app/src/com/android/bluetooth/btservice/AdapterNativeInterface.java)
     * **Novos Métodos:** Adicionadas as declarações:
         ```java
         public native int getConnectedDeviceRssiNative(byte[] address);
@@ -252,7 +252,7 @@ Esta solução utiliza a API BTM (`Bluetooth Manager`) para gerenciar o fluxo as
 
 ### 5. Sistema de Compilação (Build System)
 
-* **Arquivo:** `packages/modules/Bluetooth/system/btif/Android.bp`
+* **Arquivo:** [`packages/modules/Bluetooth/system/btif/Android.bp`](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/1c2053cc30a60130a66c77e84c1a8cacee01852b/dev/packages/modules/Bluetooth/system/btif/Android.bp)
     * O bloco `cc_library_static { name: "libbtif-core", ... }` foi modificado para incluir dependências necessárias para compilar após a inclusão dos headers JNI (mesmo que indiretamente):
         * `include_dirs: btifCommonIncludes + ["packages/modules/Bluetooth/android/app/jni"]`
         * `header_libs: ["libbluetooth_headers", "libnativehelper_header_only", "jni_headers"]`
