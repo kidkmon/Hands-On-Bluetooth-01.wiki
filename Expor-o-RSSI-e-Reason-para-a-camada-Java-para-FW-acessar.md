@@ -273,3 +273,8 @@ Esta solução utiliza a API BTM (`Bluetooth Manager`) para gerenciar o fluxo as
 10-23 14:18:46.854  2822  2984 I btm_acl : packages/modules/Bluetooth/system/stack/acl/btm_acl.cc:2609 - btm_acl_disconnected: SHAKKA_LOG: ACL desconectada. Parando monitoramento RSSI para f8:ab:e5:3c:1c:e2.
 10-23 14:18:46.854  2822  2984 I btm_acl : packages/modules/Bluetooth/system/stack/acl/btm_acl.cc:2614 - btm_acl_disconnected: SHAKKA_LOG: Desconexão completa. Handle: 0x0001, Status: 0, Reason: 0x08 (HCI_ERR_CONNECTION_TOUT)
 ```
+
+## Alunos Responsáveis e Contribuições
+|Aluno |Principais Contribuições | 
+| -------- | -------- | 
+|Matheus Fernandes Oliveira | Pesquisa, investigação, testes, implementação e documentação  |  
