@@ -225,3 +225,27 @@ A solução foi mover a chamada do método `setupLeftBehindGlobalSwitch` para o 
 **Próximos passos:**
 - Implementar JNI para a captura de sinais do RSSI.
 - Implementar a lógica para persistência das preferências do usuário.
+
+***
+# 29/10/2025
+
+## Implementação do Broadcast ACL, refactor da UI e início do estudo para criar uma notificação
+**Presentes:** Kid, Matheus A., Matheus O.,Rivanildo, Tarcísio
+
+**Atividades:**
+- Expor o RSSI e Reason para a camada Java para FW acessar;
+- Implementação do Broadcast para ACL_DISCONNECTED;
+- Refatoração da UI do app;
+- Início do estudo para criar uma notificação.
+
+**Problemas encontrados:**
+- Não foi possível testar a implementação do broadcast no app.
+
+**Evidências:**
+
+[Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/5-%E2%80%90-Expor-o-RSSI-e-Reason-para-a-camada-Java-para-FW-acessar)
+[Commit](https://github.com/kidkmon/Hands-On-Bluetooth-01/commit/9dc1f647892d6e009b6fbc665fb85281322edd59)
+
+**Próximos passos:**
+- Validar broadcast da ACL no app.
+- Implementar a lógica para criar notificação programada.
