@@ -244,6 +244,7 @@ A solução foi mover a chamada do método `setupLeftBehindGlobalSwitch` para o 
 **Evidências:**
 
 [Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/5-%E2%80%90-Expor-o-RSSI-e-Reason-para-a-camada-Java-para-FW-acessar)
+
 [Commit](https://github.com/kidkmon/Hands-On-Bluetooth-01/commit/9dc1f647892d6e009b6fbc665fb85281322edd59)
 
 **Próximos passos:**
