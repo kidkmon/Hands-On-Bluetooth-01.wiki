@@ -217,7 +217,7 @@ Esta solução utiliza a API BTM (`Bluetooth Manager`) para gerenciar o fluxo as
               bd_addr.FromOctets(reinterpret_cast<const uint8_t*>(addr));
               env->ReleaseByteArrayElements(address, addr, JNI_ABORT);
 
-              tACL_CONN* p_acl = btm_acl_for_bda(bd_addr, BT_TRANSPORT_BR_EDR); // Ajuste transport se necessario
+              tACL_CONN* p_acl = btm_acl_for_bda(bd_addr, BT_TRANSPORT_BR_EDR);
 
               if (p_acl != nullptr) { // Nao precisa checar in_use, queremos o ultimo motivo
                   log::info("SHAKKA_LOG JNI: Retornando motivo %d para %s",
