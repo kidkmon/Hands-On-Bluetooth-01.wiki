@@ -91,7 +91,7 @@ Esta solução utiliza a API BTM (`Bluetooth Manager`) para gerenciar o fluxo as
         const RawAddress& bda = p_rssi_result->rem_bda;
         int8_t rssi = p_rssi_result->rssi;
 
-        tACL_CONN* p_acl = btm_acl_for_bda(bda, BT_TRANSPORT_BR_EDR); // Ajuste transport se necessário
+        tACL_CONN* p_acl = btm_acl_for_bda(bda, BT_TRANSPORT_BR_EDR);
         if (p_acl != nullptr && p_acl->in_use) {
            p_acl->last_known_rssi = rssi;
            LOG_INFO("SHAKKA_LOG: RSSI (via BTM CB) para %s: %d", bda.ToString().c_str(), rssi);
