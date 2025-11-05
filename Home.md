@@ -12,22 +12,20 @@ Monitorar a conexão de dispositivos Bluetooth e notificar quando um dispositivo
 ### Cronograma: 
 
 1° Ciclo – 22/09 – 03/10
+* Estudo da captura de dados RSSI via Bluetooth;
+* Estudo da customização da UI da seção Bluetooth no app de Configurações;
 * Criação e configuração do repositório no GitHub do projeto;
-* Elaboração e desenvolvimento das tasks iniciais.
+* Planejar funcionalidades e parte visual do monitoramento.
 
-2° Ciclo – 06/10 – 17/10
-* Implementar a lógica para obter o motivo da desconexão bluetooth e histórico de sinal RSSI do dispositivo pareado;
-* Implementar a lógica para salvar e carregar as preferências do usuário quanto a qual dispositivo pareado monitorar e quais são as “Zonas Seguras”;
-* Implementar a interface do usuário e integrá-la à lógica de persistência.
+2° Ciclo – 06/10 – 05/11
+* Build do LineageOS no Moto G100;
+* Desenvolver método para captura do motivo de desconexão e sinal RSSI do dispositivo conectado no AOSP;
+* Desenvolver método para expor reason e RSSI através do JNI;
+* Customizar UI da seção Bluetooth no app de Configurações.
 
-3° Ciclo – 20/10 – 14/11
-* Implementar o algoritmo de Heurística para decidir, à partir da análise de dados reais (dispositivo desconectado, motivo da desconexão, histórico de RSSI e dispositivo não conectado a uma zona segura), quando emitir uma notificação para o usuário;
-* Integrar a UI e lógica heurística ao serviço;
-* Implementar o serviço de sistema, com a lógica da máquina de estados (modos ativo e passivo) para gerenciar o consumo de energia.
-
-4° Ciclo – 17/11 – 28/11
-* Correção dos principais bugs reportados;
-* Medição do consumo de bateria e otimização;
-* Calibrar lógica do algoritmo de heurística para garantir alertas corretos e evitar falsos positivos ou falsos negativos.
+3° Ciclo – 06/11 – 28/11
+* Criar sistema de notificação para dispositivos esquecidos;
+* Desenvolver SystemService para obter dados do RSSI na camada de aplicação;
+* Customização da UI.
 
 
