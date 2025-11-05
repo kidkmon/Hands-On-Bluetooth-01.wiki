@@ -26,6 +26,10 @@ Monitorar a conexão de dispositivos Bluetooth e notificar quando um dispositivo
 3° Ciclo – 06/11 – 28/11
 * Criar sistema de notificação para dispositivos esquecidos;
 * Desenvolver SystemService para obter dados do RSSI na camada de aplicação;
-* Customização da UI.
+* Customização da UI;
+* Correção dos principais bugs reportados;
+* Medição do consumo de bateria e otimização;
+* Calibrar lógica do algoritmo de monitoramento para garantir alertas corretos e evitar falsos positivos ou falsos negativos.
+
 
 
