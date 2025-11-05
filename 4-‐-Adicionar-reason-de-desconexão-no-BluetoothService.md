@@ -37,10 +37,11 @@ ERROR_DISCONNECT_REASON_TIMEOUT - código que será utilizado para localizar a r
 
 ## Desafios e Problemas
 
-Ao realizar os testes para pegar o motivo de desconexão Bluetooth, não conseguimos pegar os logs relacionados à nossa função, então decidimos abandonar essa abordagem no arquivo RemoteDevices.java e seguimos a abordagem mexendo no arquivo btm_acl.cc, segue a wiki: 
+Ao realizar os testes para pegar o motivo de desconexão Bluetooth, não conseguimos pegar os logs relacionados à nossa função, então decidimos abandonar essa abordagem no arquivo RemoteDevices.java e seguimos a abordagem mexendo no arquivo btm_acl.cc, segue a wiki: [5 - Expor Reason](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/5-%E2%80%90-Expor-o-RSSI-e-Reason-para-a-camada-Java-para-FW-acessar)
 
 ## **Alunos Responsáveis e Contribuições**
 
 | Aluno(a) | Principais Contribuições |
 | :--- | :--- |
 | **Kid Mendes** | Pesquisa, implementação, testes e documentação |
+| **Matheus Oliveira | Pesquisa, testes e documentação |
