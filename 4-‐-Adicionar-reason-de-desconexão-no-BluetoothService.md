@@ -35,6 +35,9 @@ ERROR_DISCONNECT_REASON_TIMEOUT - código que será utilizado para localizar a r
 
    packages/modules/Bluetooth/android/app/src/com/android/bluetooth/btservice/RemoteDevices.java
 
+## Desafios e Problemas
+
+Ao realizar os testes para pegar o motivo de desconexão Bluetooth, não conseguimos pegar os logs relacionados à nossa função, então decidimos abandonar essa abordagem no arquivo RemoteDevices.java e seguimos a abordagem mexendo no arquivo btm_acl.cc, segue a wiki: 
 
 ## **Alunos Responsáveis e Contribuições**
 
