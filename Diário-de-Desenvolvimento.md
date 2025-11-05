@@ -250,3 +250,54 @@ A solução foi mover a chamada do método `setupLeftBehindGlobalSwitch` para o 
 **Próximos passos:**
 - Validar broadcast da ACL no app.
 - Implementar a lógica para criar notificação programada.
+
+***
+# 31/10/2025
+
+## Teste app, customização da UI e estudo para criar uma notificação
+**Presentes:**  Matheus A., Tarcísio
+
+**Atividades:**
+- Teste do broadcast da acl no app;
+- Customização da UI do app;
+- Continuação do estudo para criar uma notificação.
+
+**Problemas encontrados:**
+
+**Evidências:**
+
+**Próximos passos:**
+- Implementar a lógica para criar notificação programada.
+
+***
+# 03/11/2025
+
+## Estudo de SystemService e criação da apresentação parcial
+**Presentes:**  Kid, Matheus O.
+
+**Atividades:**
+- Estudo de como criar um system service;
+- Início da escrita da apresentação parcial.
+
+**Problemas encontrados:**
+
+**Evidências:**
+
+[Tutorial SystemService](https://medium.com/@mmohamedrashik/system-service-in-android-create-system-service-in-aosp-b3028d17b946)
+
+**Próximos passos:**
+- Implementar SystemService.
+
+***
+# 05/11/2025
+
+## Apresentação parcial
+**Presentes:** Kid, Matheus A., Matheus O., Rivanildo e Tarcísio
+
+**Atividades:**
+- Criação de slides para apresentação;
+- Apresentação para a turma.
+
+**Evidências:**
+
+[Slides](https://www.canva.com/design/DAG3rYfOUKA/H0VG4rJstI4QUxnzWDqfyA/view?utm_content=DAG3rYfOUKA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h28de4c3af2)
