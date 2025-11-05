@@ -120,7 +120,7 @@ Esta solução utiliza a API BTM (`Bluetooth Manager`) para gerenciar o fluxo as
       * `alarm_set(...)` reagenda o timer. É o que cria o loop periódico. Assim que a solicitação é feita, o timer é configurado para chamar esta mesma função (`poll_rssi_cb`) novamente após o intervalo definido.
 
         ```c++
-          static void poll_rssi_cb(void* data) {
+            static void poll_rssi_cb(void* data) {
             tACL_CONN* p_acl = static_cast<tACL_CONN*>(data);
 
             if (p_acl == nullptr || !p_acl->in_use) {
