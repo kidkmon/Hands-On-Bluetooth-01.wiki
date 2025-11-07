@@ -280,6 +280,7 @@ A solução foi mover a chamada do método `setupLeftBehindGlobalSwitch` para o 
 - Início da escrita da apresentação parcial.
 
 **Problemas encontrados:**
+Falta de energia na universidade.
 
 **Evidências:**
 
@@ -301,3 +302,18 @@ A solução foi mover a chamada do método `setupLeftBehindGlobalSwitch` para o 
 **Evidências:**
 
 [Slides](https://www.canva.com/design/DAG3rYfOUKA/H0VG4rJstI4QUxnzWDqfyA/view?utm_content=DAG3rYfOUKA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h28de4c3af2)
+
+***
+# 07/11/2025
+
+## Desenvolvimento do SystemService
+**Presentes:** Kid, Matheus O., Rivanildo
+
+**Atividades:**
+- Implementação do SystemService
+- Build do SystemService.
+
+**Evidências:**
+
+**Próximos passos:**
+- Continuação do SystemService.
