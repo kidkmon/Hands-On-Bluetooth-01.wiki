@@ -313,6 +313,9 @@ Falta de energia na universidade.
 - Implementação do SystemService
 - Build do SystemService.
 
+**Problemas encontrados:**
+Problemas na criação do serviço.
+
 **Evidências:**
 
 **Próximos passos:**
