@@ -9,18 +9,18 @@
 **Arquivo (Novo):** [`packages/modules/Bluetooth/android/app/src/com/android/bluetooth/btservice/DisconnectNotificationService.java`](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/a72578344c7dc41943b0718c4c458b17e395fe00/dev/packages/modules/Bluetooth/android/app/src/com/android/bluetooth/btservice/DisconnectNotificationService.java)
 
 * Um Service é criado.
-* No onCreate(), ele inicializa o NotificationManager, cria um NotificationChannel, e obtém a instância da AdapterNativeInterface.
-* No onStartCommand(), ele registra um BroadcastReceiver (mDisconnectReceiver) para ouvir a ação BluetoothDevice.ACTION_ACL_DISCONNECTED.
-* O onReceive() do receiver:
-  * Verifica uma SystemProperty (persist.bluetooth.disconnect_notify.enabled) para ver se a feature está ativa.
-  * Chama mNativeInterface.getDisconnectionReasonNative(...).
-  * Se reason == HCI_REASON_CONNECTION_TIMEOUT (0x08), ele chama sendDisconnectNotification().
+* No `onCreate()`, ele inicializa o `NotificationManager`, cria um `NotificationChannel`, e obtém a instância da `AdapterNativeInterface`.
+* No `onStartCommand()`, ele registra um `BroadcastReceiver` (`mDisconnectReceiver`) para ouvir a ação `BluetoothDevice.ACTION_ACL_DISCONNECTED`.
+* O `onReceive()` do receiver:
+  * Verifica uma `SystemProperty `(`persist.bluetooth.disconnect_notify.enabled`) para ver se a feature está ativa.
+  * Chama `mNativeInterface.getDisconnectionReasonNative(...)`.
+  * Se `reason == HCI_REASON_CONNECTION_TIMEOUT` (0x08), ele chama `sendDisconnectNotification()`.
 
 ## Ativação do Serviço
 
 **Arquivo (Modificado):** [`packages/modules/Bluetooth/android/app/src/com/android/bluetooth/btservice/AdapterService.java`](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/a72578344c7dc41943b0718c4c458b17e395fe00/dev/packages/modules/Bluetooth/android/app/src/com/android/bluetooth/btservice/AdapterService.java)
 
-* Para garantir que o DisconnectNotificationService inicie junto com o Bluetooth, uma chamada startService foi adicionada ao onCreate do AdapterService
+* Para garantir que o `DisconnectNotificationService` inicie junto com o Bluetooth, uma chamada `startService` foi adicionada ao `onCreate` do `AdapterService`
 
 ```java
  Log.i(TAG, "SHAKKA_LOG: AdapterService.onCreate() - PRESTES A INICIAR DisconnectNotificationService com Ação...");
