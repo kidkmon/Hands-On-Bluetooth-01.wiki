@@ -321,3 +321,44 @@ Problemas na criação do serviço.
 
 **Próximos passos:**
 - Continuação do SystemService.
+
+***
+# 10/11/2025
+
+## Continuação do desenvolvimento do SystemService
+**Presentes:** Matheus O.
+
+**Atividades:**
+- Fix de permissão e declaração do serviço no AndroidManifest;
+- Adição da action no SystemService;
+- Build do SystemService.
+
+**Problemas encontrados:**
+Não foi possível disparar uma notificação através do serviço.
+
+**Evidências:**
+
+[Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/6-%E2%80%90-Criar-um-novo-SystemService)
+
+**Próximos passos:**
+- Continuação da implementação da notificação no SystemService.
+
+***
+# 12/11/2025
+
+## Continuação do desenvolvimento do SystemService
+**Presentes:** Kid, Matheus O.
+
+**Atividades:**
+- Fix de notificação no SystemService;
+- Build do SystemService.
+
+**Problemas encontrados:**
+
+**Evidências:**
+
+[Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/6-%E2%80%90-Criar-um-novo-SystemService)
+
+**Próximos passos:**
+- .
+
