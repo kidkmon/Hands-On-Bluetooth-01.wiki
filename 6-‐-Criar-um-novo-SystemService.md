@@ -58,7 +58,9 @@
 
 ## Desafio Atual (Não Resolvido)
 
-```c++
+Logs:
+
+```
 shakka@shakka-b650md3hp:~/android/lineage$ adb logcat | grep -i "DisconnectNotificationService"*
 11-12 13:49:13.437  2561  2561 I BluetoothAdapterService: SHAKKA_LOG: AdapterService.onCreate() - PRESTES A INICIAR DisconnectNotificationService com Ação...
 11-12 13:49:13.437  2561  2561 I BluetoothAdapterService: SHAKKA_LOG: AdapterService.onCreate() - DEPOIS DE INICIAR DisconnectNotificationService
