@@ -347,7 +347,7 @@ Não foi possível disparar uma notificação através do serviço.
 # 12/11/2025
 
 ## Continuação do desenvolvimento do SystemService
-**Presentes:** Kid, Matheus O.
+**Presentes:** Kid, Matheus A., Matheus O., Rivanildo
 
 **Atividades:**
 - Fix de notificação no SystemService;
