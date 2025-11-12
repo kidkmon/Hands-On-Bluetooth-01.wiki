@@ -354,11 +354,12 @@ Não foi possível disparar uma notificação através do serviço.
 - Build do SystemService.
 
 **Problemas encontrados:**
+O método de notificação quando ocorre uma desconexão de um dispositivo conectado não está sendo chamada, necessário investigação.
 
 **Evidências:**
 
 [Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/6-%E2%80%90-Criar-um-novo-SystemService)
 
 **Próximos passos:**
-- .
+- Investigar método de notificação de desconexão.
 
