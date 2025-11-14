@@ -248,7 +248,7 @@ Para resolver, foram necessárias três modificações principais:
 
 **Arquivo:** `packages/modules/Bluetooth/system/stack/acl/btm_acl.cc`
 
-1.  A nova função foi adicionada à struct `StackAclBtmAcl` (para torná-la "amiga" e corrigir o erro de compilação `acl_db is private`):
+1.  A nova função foi adicionada à struct `StackAclBtmAcl` (para corrigir o erro de compilação `acl_db is private`):
     ```c++
     struct StackAclBtmAcl {
       // ...
@@ -260,7 +260,7 @@ Para resolver, foram necessárias três modificações principais:
     };
     ```
 
-2.  Implementada a função "amiga" (copiada de `btm_bda_to_acl` mas **sem** o `p_acl->in_use`):
+2.  Implementada a função (copiada de `btm_bda_to_acl` mas **sem** o `p_acl->in_use`):
     ```c++
     // ***** ADIÇÃO *****
     tACL_CONN* StackAclBtmAcl::btm_bda_to_acl_even_if_not_in_use(
