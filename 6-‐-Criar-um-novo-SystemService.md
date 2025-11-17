@@ -2,8 +2,6 @@
 
 **Objetivo:** Criar um serviço persistente no processo com.android.bluetooth para consumir os dados da JNI e disparar notificações.
 
-**Status:** Em Andamento (Enfrentando Desafios)
-
 ## Criação do Serviço de Notificação
 
 **Arquivo (Novo):** [`packages/modules/Bluetooth/android/app/src/com/android/bluetooth/btservice/DisconnectNotificationService.java`](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/a72578344c7dc41943b0718c4c458b17e395fe00/dev/packages/modules/Bluetooth/android/app/src/com/android/bluetooth/btservice/DisconnectNotificationService.java)
