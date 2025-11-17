@@ -201,7 +201,7 @@ O serviço foi atualizado para ler a configuração do `Settings.Global` em vez 
     <!-- ... (outros blocos </privapp-permissions>) ... -->
     
     <!-- 
-      ADIÇÃO: Concede permissão de escrita de configurações
+      Concede permissão de escrita de configurações
       ao aplicativo de UI (BReminder).
     -->
     <privapp-permissions package="com.android.breminder.settings">
