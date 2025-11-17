@@ -105,7 +105,7 @@ A solução foi mover a chamada do método `setupLeftBehindGlobalSwitch` para o 
 
 **Evidências:**
 
-[Bluetooth Reason Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/3-%E2%80%90-Adicionar-reason-de-desconex%C3%A3o-no-BluetoothService)
+[Bluetooth Reason Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/4-%E2%80%90-Adicionar-reason-de-desconex%C3%A3o-no-BluetoothService)
 
 [Confirmação de que a classe Java está monitorando a mudança de estado do botão](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/main/wiki_imagens/WhatsApp%20Image%202025-10-10%20at%2019.44.34.jpeg)
 
