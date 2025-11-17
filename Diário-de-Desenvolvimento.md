@@ -33,7 +33,7 @@ O objetivo principal foi validar um método para capturar o RSSI de um dispositi
 
 **Evidências:**
 
-[Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/2-%E2%80%90-Captura-de-RSSI-de-Dispositivos-Bluetooth)
+[Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/2-%E2%80%90-Captura-de-RSSI-de-Dispositivos-Bluetooth-no-Linux)
 
 
 **Próximos passos:**
