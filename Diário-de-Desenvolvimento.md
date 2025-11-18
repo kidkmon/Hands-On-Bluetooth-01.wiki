@@ -363,3 +363,26 @@ O método de notificação quando ocorre uma desconexão de um dispositivo conec
 **Próximos passos:**
 - Investigar método de notificação de desconexão.
 
+***
+# 17/11/2025
+
+## Desenvolvimento da Zona Segura, implementação da feature para ativar/desativar no app e alteração da UI
+**Presentes:** Kid, Matheus A., Matheus O.
+
+**Atividades:**
+- Implementação da feature para ativar/desativar no app;
+- Desenvolvimento da zona segura para salvar os nomes do wifi que não serão monitorados;
+- Implementação da UI da Zona Segura.
+
+**Problemas encontrados:**
+
+**Evidências:**
+
+[Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/7-%E2%80%90-Cria%C3%A7%C3%A3o-do-App-para-controlar-a-feature)
+
+<img width="398" height="642" alt="Screenshot_20251117_201036" src="https://github.com/user-attachments/assets/5442fdaa-8f65-46a4-a3a2-efe1e89085b8" />
+
+
+**Próximos passos:**
+- Integrar lógica da Zona Segura com a nova UI.
+
