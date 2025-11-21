@@ -222,6 +222,14 @@ O serviço foi atualizado para ler a configuração do `Settings.Global` em vez 
     PRODUCT_PACKAGES += \
         DisconnectNotifierSettings
     ```
+
+## 5. MUDANÇA envolvendo priapp-permissions
+
+* Foi alterado a forma que damos permissão ao app, removemos a mudança em `vendor/motorola/sm8250-common/proprietary/etc/permissions/privapp-permissions-qti.xml` e criamos dois arquivos:
+
+**Arquivo:** [`packages/apps/DisconnectNotifierSettings/privapp-permissions-breminder.xml`](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/37429789da2da4cc1e811feca3e330eafa8a7c16/dev/packages/apps/DisconnectNotifierSettings/privapp-permissions-breminder.xml)
+**Arquivo:** [`packages/apps/DisconnectNotifierSettings/default-permissions-breminder.xml`](https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/37429789da2da4cc1e811feca3e330eafa8a7c16/dev/packages/apps/DisconnectNotifierSettings/default-permissions-breminder.xml)
+
 ## Alunos Responsáveis e Contribuições
 |Aluno |Principais Contribuições | 
 | -------- | -------- | 
