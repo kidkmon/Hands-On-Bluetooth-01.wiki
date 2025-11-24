@@ -235,7 +235,8 @@ Nesses arquivos definimos as permissões, o `default-permission-breminder.xml` f
 
 ### Imagem do app
 
-<img width="300" height="720" alt="image" src="https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/main/wiki_imagens/app.png?raw=true" />
+<img width="300" height="720" alt="image" src="https://github.com/user-attachments/assets/b02b40ac-689a-48fe-87e4-5e89b1817062" />
+
 
 ## Alunos Responsáveis e Contribuições
 |Aluno |Principais Contribuições | 
