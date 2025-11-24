@@ -391,7 +391,8 @@ Para resolver, foram necessárias três modificações principais:
     ```
 ### Imagem da funcionalidade disparando a notificação
 
-<img width="300" height="720" alt="image" src="https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/main/wiki_imagens/notificacao.png?raw=true" />
+<img width="300" height="720" alt="image" src="https://github.com/user-attachments/assets/576769eb-b1ac-4ff2-a0fc-c345361fccfc" />
+
 
 
 ## Alunos Responsáveis e Contribuições
