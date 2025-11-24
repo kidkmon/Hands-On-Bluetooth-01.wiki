@@ -233,6 +233,10 @@ O serviço foi atualizado para ler a configuração do `Settings.Global` em vez 
 
 Nesses arquivos definimos as permissões, o `default-permission-breminder.xml` foi criado para resolver um bug, onde o popup para pedir permissão (que aparece na primeira vez) não estava aparecendo.
 
+### Imagem do app
+
+<img width="300" height="720" alt="image" src="https://github.com/kidkmon/Hands-On-Bluetooth-01/blob/main/wiki_imagens/app.png?raw=true" />
+
 ## Alunos Responsáveis e Contribuições
 |Aluno |Principais Contribuições | 
 | -------- | -------- | 
