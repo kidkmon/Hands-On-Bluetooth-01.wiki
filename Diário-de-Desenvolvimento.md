@@ -453,7 +453,7 @@ O método de notificação quando ocorre uma desconexão de um dispositivo conec
 # 24/11/2025
 
 ## Apresentação final do Hands-On
-**Presentes:** Kid, Matheus A., Matheus O., Rivanildo
+**Presentes:** Kid, Matheus A., Matheus O., Rivanildo, Tarcísio
 
 **Atividades:**
 - Apresentação final Hands-On
