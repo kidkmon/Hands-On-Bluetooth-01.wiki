@@ -464,8 +464,10 @@ O método de notificação quando ocorre uma desconexão de um dispositivo conec
 
 [Apresentação](https://www.canva.com/design/DAG5oGh1YUc/m0GUGGJlGw6CyvPzgpiReQ/view?utm_content=DAG5oGh1YUc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h9108b8c17a)
 
+[Wiki](https://github.com/kidkmon/Hands-On-Bluetooth-01/wiki/HandsOn-%E2%80%90-Final)
+
 
 **Próximos passos:**
-- Hands-On finalizado.
+- Hands-On finalizado 😃 .
 
 
