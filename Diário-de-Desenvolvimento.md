@@ -386,3 +386,86 @@ O método de notificação quando ocorre uma desconexão de um dispositivo conec
 **Próximos passos:**
 - Integrar lógica da Zona Segura com a nova UI.
 
+# 19/11/2025
+
+## Desenvolvimento da Zona Segura e UI
+**Presentes:** Kid, Matheus A.
+
+**Atividades:**
+- Desenvolvimento da zona segura para salvar os nomes do wifi que não serão monitorados;
+- Implementação da UI da Zona Segura.
+
+**Problemas encontrados:**
+
+**Evidências:**
+
+[Commit](https://github.com/kidkmon/Hands-On-Bluetooth-01/commit/ea80d227cb98c95baca66011e60f0eb3bbe06401)
+
+[Commit](https://github.com/kidkmon/Hands-On-Bluetooth-01/commit/40efb859491907f59e0895c09567ca4a1c05e59e)
+
+
+**Próximos passos:**
+- Integrar Zona Segura no priv-app.
+
+# 21/11/2025
+
+## Integrar feature de Zona Segura no priv-app
+**Presentes:** Matheus O.
+
+**Atividades:**
+- Integrar feature da Zona Segura no app privilegiado.
+
+**Problemas encontrados:**
+
+**Evidências:**
+
+[Commit](https://github.com/kidkmon/Hands-On-Bluetooth-01/commit/37429789da2da4cc1e811feca3e330eafa8a7c16)
+
+[Commit](https://github.com/kidkmon/Hands-On-Bluetooth-01/commit/740f136a317464b0b20dd461f61ae75f19bc0461)
+
+[Commit](https://github.com/kidkmon/Hands-On-Bluetooth-01/commit/fa83fb614932e11625d822dbe519f5b76cf82af3)
+
+
+**Próximos passos:**
+- Criar slides para apresentação final.
+
+# 24/11/2025
+
+## Criação dos slides para apresentação final do Hands-On
+**Presentes:** Kid, Matheus A., Matheus O., Rivanildo
+
+**Atividades:**
+- Criar slides atualizados com os desenvolvimentos recentes do Hands-On;
+- Treinamento de apresentação
+
+**Problemas encontrados:**
+
+**Evidências:**
+
+[Apresentação](https://www.canva.com/design/DAG5oGh1YUc/m0GUGGJlGw6CyvPzgpiReQ/view?utm_content=DAG5oGh1YUc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h9108b8c17a)
+
+
+**Próximos passos:**
+- Finalização da Wiki de Referência do Hands-On Final;
+- Apresentação do Hands-On Final.
+
+
+# 24/11/2025
+
+## Apresentação final do Hands-On
+**Presentes:** Kid, Matheus A., Matheus O., Rivanildo
+
+**Atividades:**
+- Apresentação final Hands-On
+
+**Problemas encontrados:**
+
+**Evidências:**
+
+[Apresentação](https://www.canva.com/design/DAG5oGh1YUc/m0GUGGJlGw6CyvPzgpiReQ/view?utm_content=DAG5oGh1YUc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h9108b8c17a)
+
+
+**Próximos passos:**
+- Hands-On finalizado.
+
+
