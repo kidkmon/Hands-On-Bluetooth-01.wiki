@@ -23,7 +23,7 @@ Monitorar a conexão de dispositivos Bluetooth e notificar quando um dispositivo
 * Desenvolver método para expor reason e RSSI através do JNI;
 * Customizar UI da seção Bluetooth no app de Configurações.
 
-3° Ciclo – 06/11 – 28/11
+3° Ciclo – 06/11 – 26/11
 * Criar sistema de notificação para dispositivos esquecidos;
 * Desenvolver SystemService para obter dados do RSSI na camada de aplicação;
 * Customização da UI;
